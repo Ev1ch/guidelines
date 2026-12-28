@@ -4,6 +4,7 @@
 
 - Use the latest stable versions of dependencies, Node.js, and other tools.
 - Use `.nvmrc` to specify the Node.js version.
+- Use Typescript.
 
 ## 2. General Conventions
 
