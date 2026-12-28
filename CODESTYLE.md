@@ -93,7 +93,7 @@ export const Button = (props: ButtonProps) => {
 - Prefer utility classes over custom CSS whenever possible.
 - Keep styling consistent with the project's existing conventions.
 
-## 6. Git Conventions
+## 6. Git
 
 - Follow the Conventional Commits specification.
 - Use appropriate commit types and descriptive commit messages. Examples:
