@@ -138,8 +138,8 @@ const Button = (...) => {
 
 ```text
 feat: add user authentication
-fix: handle invalid form submissions
-refactor: extract reusable button component
+fix(auth): handle invalid form submissions
+refactor(components): extract reusable button component
 chore: update dependencies
 docs: update development guidelines
 ```
