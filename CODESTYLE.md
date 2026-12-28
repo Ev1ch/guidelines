@@ -93,7 +93,13 @@ export const Button = (props: ButtonProps) => {
 - Prefer utility classes over custom CSS whenever possible.
 - Keep styling consistent with the project's existing conventions.
 
-## 6. Git
+## 6. Performance
+
+- Minimize unnecessary component re-renders.
+- Keep component state as local as reasonably possible to prevent full-app re-rendering.
+- Use memoization when needed, but take React Compiler into consideration.
+
+## 7. Git
 
 - Follow the Conventional Commits specification.
 - Use appropriate commit types and descriptive commit messages. Examples:
