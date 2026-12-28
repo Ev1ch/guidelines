@@ -10,7 +10,7 @@
 ### 2.1. Naming
 
 - Use camelCase for variables, functions, and other applicable code entities.
-- Use descriptive, fully spelled-out names. Avoid abbreviations.
+- Use descriptive, fully spelled-out names. Avoid abbreviations. Examples:
 
 ```ts
 // Good
@@ -24,7 +24,7 @@ const aId = 123;
 
 - Use named exports only. Avoid default exports.
 - Prefer importing specific members instead of entire modules whenever possible.
-- Avoid barrel imports and exports.
+- Avoid barrel imports and exports. Examples:
 
 ```ts
 // Good
@@ -96,9 +96,7 @@ export const Button = (props: ButtonProps) => {
 ## 6. Git Conventions
 
 - Follow the Conventional Commits specification.
-- Use appropriate commit types and descriptive commit messages.
-
-Examples:
+- Use appropriate commit types and descriptive commit messages. Examples:
 
 ```text
 feat: add user authentication
