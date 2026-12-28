@@ -34,17 +34,35 @@ import { useEffect } from "react";
 import React from "react";
 ```
 
+- Use configured base paths/`@...` alliases instead of deep relative paths.
+
 ### 2.3. Types
 
 - Prefer interfaces over type aliases when applicable.
 - Extract core application entities and shared types into root-level `types` directories.
-- Reuse shared types instead of duplicating their definitions.
+- Reuse shared entity types instead of duplicating their definitions.
+- Enum value keys should be uppercase. Example:
+
+```ts
+enum Direction {
+  RIGHT = "right",
+  LEFT = "left",
+}
+```
+
+- For API communication, use DTO interfaces.
+- Constants should use uppercase. Example:
+
+```ts
+const RETRIES_NUMBER = 3;
+```
 
 ### 2.4. Directory Structure
 
 - Organize files by feature or responsibility.
 - Group entities belonging to the same common category into dedicated directories using kebab-case naming.
 - Keep directory and file structures consistent and predictable.
+- Component directories should use pascal case.
 
 ## 3. Code Organization
 
@@ -52,6 +70,7 @@ import React from "react";
 
 - Place each component in its own directory.
 - Each component directory should contain:
+  `ComponentName`
   - `ComponentName.tsx` — component implementation.
   - `index.ts` — named re-export of the component.
 - Extract the component props interface before the component definition.
@@ -66,6 +85,18 @@ interface ButtonProps {
 export const Button = (props: ButtonProps) => {
   // Component implementation
 };
+```
+
+- Don't use inline callback in components, extract handlers. Example
+
+```tsx
+const Button = (...) => {
+  const handleClick = (...) => {
+    ....
+  }
+
+  return ...
+}
 ```
 
 ### 3.2. Validation
@@ -91,7 +122,7 @@ export const Button = (props: ButtonProps) => {
 
 - Use Tailwind CSS for styling.
 - Prefer utility classes over custom CSS whenever possible.
-- Keep styling consistent with the project's existing conventions.
+- Never hardcode hex colors, font sizes, or spacing magic numbers. Consume values from theme tokens/classes.
 
 ## 6. Performance
 
