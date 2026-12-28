@@ -1,4 +1,4 @@
-# Development Guidelines
+# Guidelines
 
 ## 1. Infrastructure
 
