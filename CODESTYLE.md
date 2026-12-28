@@ -63,9 +63,9 @@ interface ButtonProps {
   // Props definition
 }
 
-export function Button(props: ButtonProps) {
+export const Button = (props: ButtonProps) => {
   // Component implementation
-}
+};
 ```
 
 ### 3.2. Validation
